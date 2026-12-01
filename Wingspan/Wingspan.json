@@ -10077,6 +10077,252 @@
                     }
                 }
             ]
+        },
+        {
+            "ID": "bf0643af-4b90-473a-8990-4f866ec9a6a4",
+            "Tags": [
+                "NewContent"
+            ],
+            "PlatformsToShowOn": 2047,
+            "StartDateTicks": 639316800000000000,
+            "EndDateTicks": 946391904000000000,
+            "Priority": 2,
+            "IsPinned": false,
+            "PresetImageName": "",
+            "RemoteImageName": "Wingspan_BPBOUSA.png",
+            "Title": {
+                "LocalizedTexts": [
+                    {
+                        "Language": "en",
+                        "Text": "Introducing Wingspan Bird Pack: Birds of the U.S.A.!"
+                    },
+                    {
+                        "Language": "pl",
+                        "Text": "Przedstawiamy Na Skrzydłach: Ptasia Paczka – Ptaki Stanów Zjednoczonych!"
+                    },
+                    {
+                        "Language": "de",
+                        "Text": "Wir präsentieren das „Wingspan-Vogelpaket: Vögel aus den USA“!"
+                    },
+                    {
+                        "Language": "fr",
+                        "Text": "Découvrez le Pack Oiseaux des États-Unis de Wingspan !"
+                    },
+                    {
+                        "Language": "es",
+                        "Text": "¡Presentamos el paquete Aves de EE. UU. de Wingspan!"
+                    },
+                    {
+                        "Language": "pt-BR",
+                        "Text": "Apresentando o Pacote de Aves de Wingspan: Aves dos EUA!"
+                    },
+                    {
+                        "Language": "ja",
+                        "Text": "『ウイングスパン』バードパック「米国の鳥類」が登場！"
+                    },
+                    {
+                        "Language": "ru",
+                        "Text": "Встречайте набор «Птицы США» для «Крыльев»!"
+                    },
+                    {
+                        "Language": "zh",
+                        "Text": "《展翅翱翔》鸟类牌包：美国鸟类 正式登场！"
+                    },
+                    {
+                        "Language": "zh-Hant",
+                        "Text": "《展翅翱翔》鳥類牌包：美國鳥類 正式登場！"
+                    },
+                    {
+                        "Language": "it",
+                        "Text": "Vi presentiamo il Pacchetto di uccelli di Wingspan: Uccelli degli Stati Uniti!"
+                    },
+                    {
+                        "Language": "ko",
+                        "Text": "윙스팬 조류 팩: 미국의 새을 소개합니다!"
+                    },
+                    {
+                        "Language": "uk",
+                        "Text": "До вашої уваги — набір «Крила: Птахи США»!"
+                    }
+                ]
+            },
+            "Header": {
+                "LocalizedTexts": [
+                    {
+                        "Language": "en",
+                        "Text": "Wingspan Bird Pack: Birds of the U.S.A. is Available Now!"
+                    },
+                    {
+                        "Language": "pl",
+                        "Text": "Na Skrzydłach: Ptasia Paczka – Ptaki Stanów Zjednoczonych już dostępna!"
+                    },
+                    {
+                        "Language": "de",
+                        "Text": "Das „Wingspan-Vogelpaket: Vögel aus den USA“ ist jetzt verfügbar!"
+                    },
+                    {
+                        "Language": "fr",
+                        "Text": "Le Pack Oiseaux des États-Unis de Wingspan est désormais disponible !"
+                    },
+                    {
+                        "Language": "es",
+                        "Text": "¡Ya está disponible el paquete Aves de EE. UU. de Wingspan!"
+                    },
+                    {
+                        "Language": "pt-BR",
+                        "Text": "O Pacote de Aves de Wingspan: Aves dos EUA já está disponível!"
+                    },
+                    {
+                        "Language": "ja",
+                        "Text": "『ウイングスパン』バードパック「米国の鳥類」が配信開始！"
+                    },
+                    {
+                        "Language": "ru",
+                        "Text": "Набор «Птицы США» для «Крыльев» уже доступен!"
+                    },
+                    {
+                        "Language": "zh",
+                        "Text": "《展翅翱翔》鸟类牌包：美国鸟类现已上线！"
+                    },
+                    {
+                        "Language": "zh-Hant",
+                        "Text": "《展翅翱翔》鳥類牌包：美國鳥類現已推出！"
+                    },
+                    {
+                        "Language": "it",
+                        "Text": "Il Pacchetto di uccelli di Wingspan: Uccelli degli Stati Uniti è ora disponibile!"
+                    },
+                    {
+                        "Language": "ko",
+                        "Text": "윙스팬 조류 팩: 미국의 새가 지금 출시되었습니다!"
+                    },
+                    {
+                        "Language": "uk",
+                        "Text": "Набір «Крила: Птахи США» вже доступний!"
+                    }
+                ]
+            },
+            "Content": [
+                {
+                    "PlatformsToShowOn": 2047,
+                    "Text": {
+                        "LocalizedTexts": [
+                            {
+                                "Language": "en",
+                                "Text": "Expand your bird sanctuary with Wingspan Bird Pack: Birds of the U.S.A., featuring species from across the United States!\n\nEnhance your wildlife preserve with the fan-designed 25 American bird cards with unique powers, and listen to them sing with this digital Bird Pack.\n\nAdd new favorites to your collection with bird species from a wide range of U.S. habitats never before seen in Wingspan Digital, and unlock an exclusive player portrait.\n\nGive your preserves a bold and varied collection of new feathers from coast to coast."
+                            },
+                            {
+                                "Language": "pl",
+                                "Text": "Rozwiń swoje ptasie sanktuarium dzięki Na Skrzydłach: Ptasia Paczka – Ptaki Stanów Zjednoczonych, zawierającej gatunki z całego USA!\n\nWraz z pakietem wzbogać swój rezerwat o 25 zaprojektowanych przez fanów kart amerykańskich ptaków z unikalnymi zdolnościami i wsłuchaj się w ich śpiew.\n\nDodaj do swojej kolekcji nowe ulubione gatunki z różnorodnych siedlisk Stanów Zjednoczonych, pojawiające się po raz pierwszy w cyfrowej wersji Na Skrzydłach, i odblokuj ekskluzywny portret gracza.\n\nWypełnij swoje rezerwaty nowymi, barwnymi gatunkami z każdego zakątka USA."
+                            },
+                            {
+                                "Language": "de",
+                                "Text": "Erweitere dein Vogelreservat mit dem „Wingspan-Vogelpaket: Vögel aus den USA“, das Vogelarten aus den Vereinigten Staaten von Amerika umfasst!\n \n Ergänze dein Wildtierreservat um 25 von Fans gestaltete Karten US-amerikanischer Vögel mit einzigartigen Fähigkeiten, und lausche ihren Gesängen in diesem digitalen Vogelpaket.\n \n Bereichere deine Sammlung mit neuen Lieblingen – Vogelarten aus einer Vielzahl von Lebensräumen in den USA, die es in Wingspan Digital bisher nicht zu sehen gab – und schalte ein besonderes Spielerprofilbild frei.\n \n Öffne deine Reservate für eine beeindruckende und vielfältige Sammlung neuer Vögel aus allen Teilen des Landes."
+                            },
+                            {
+                                "Language": "fr",
+                                "Text": "Élargissez votre sanctuaire aviaire avec le Pack Oiseaux des États-Unis de Wingspan, qui met à l'honneur des espèces provenant de tous les États-Unis !\n \n Enrichissez votre volière avec 25 cartes d'oiseaux américains conçues par les fans et dotées de pouvoirs uniques, et écoutez-les chanter dans ce pack d'oiseaux numérique.\n \n Agrémentez votre collection de nouvelles espèces d'oiseaux issues de divers habitats américains jamais vues auparavant dans l'édition numérique de Wingspan et débloquez un portrait exclusif.\n \n Apportez une touche d'audace et de la diversité à votre volière grâce à ces nouvelles espèces venues des quatre coins des États-Unis."
+                            },
+                            {
+                                "Language": "es",
+                                "Text": "¡Amplía tu santuario de aves con el paquete Aves de EE. UU. de Wingspan, repleto de especies de los Estados Unidos!\n \n Mejora tu aviario con 25 cartas de aves estadounidenses con poderes únicos diseñadas por fans y disfruta de su canto con este paquete de aves digital.\n \n Añade tus nuevas aves favoritas a tu colección con estas especies de una amplia variedad de hábitats de EE. UU. nunca vistas en Wingspan Digital y desbloquea un retrato de jugador exclusivo.\n \n Dale a tu reserva un toque llamativo y variado con los plumajes de las aves que habitan de costa a costa."
+                            },
+                            {
+                                "Language": "pt-BR",
+                                "Text": "Expanda seu santuário de aves com o Pacote de Aves de Wingspan: Aves dos EUA, trazendo espécies de todo o território norte-americano!\n \n Aprimore sua reserva natural com 25 cartas de aves norte-americanas criadas por fãs, cada uma com poderes exclusivos, e ouça seus cantos neste Pacote de Aves digital.\n \n Adicione novas espécies favoritas à sua coleção com aves de diversos habitats dos Estados Unidos nunca vistas antes em Wingspan Digital e desbloqueie uma imagem de jogador exclusiva.\n \n Dê às suas reservas naturais uma coleção ousada e variada de novas plumagens de costa a costa."
+                            },
+                            {
+                                "Language": "ja",
+                                "Text": "アメリカ合衆国の種をフィーチャーした『ウイングスパン』バードパック「米国の鳥類」で、鳥たちの楽園を拡張しましょう！\n \n ファンのデザインによるユニークな能力を持つ25種類の米国の鳥カードで、野生動物の保護区を充実させ、デジタルバードパックで新しい鳥たちの歌声に耳を傾けましょう。\n \n 『ウイングスパン』デジタル版で初登場の広範な米国の生息地の鳥の種類をあなたの新しいお気に入りコレクションに加えて、限定プレイヤーポートレイトをアンロックしましょう。\n \n あなたの保護区に、太平洋岸から大西洋岸までの大胆で変化に富む新たな鳥類のコレクションが加わります。"
+                            },
+                            {
+                                "Language": "ru",
+                                "Text": "Пополните свой заповедник видами из Соединённых Штатов с помощью набора «Птицы США» для «Крыльев»!\n \n С этим созданным фанатами цифровым набором пернатых вы получите 25 карт американских птиц и сможете насладиться их пением. У всех птиц уникальные свойства.\n \n Найдите новых любимцев из числа птиц из разнообразных американских ареалов, прежде не летавших по просторам цифровой версии «Крыльев», и откройте эксклюзивный портрет игрока.\n \n Пополните свой заповедник многочисленными новыми пернатыми, населяющими США от побережья до побережья."
+                            },
+                            {
+                                "Language": "zh",
+                                "Text": "通过《展翅翱翔》鸟类牌包：美国鸟类中来自美国各地的鸟儿们，扩展你的鸟类保护区吧！\n\n通过这款由玩家设计的数字版鸟类牌包，为你的自然保护区加入25张拥有独特能力的美国鸟类卡牌，并聆听它们动人的歌声。\n\n将此前从未在《展翅翱翔》数字版中登场、来自美国多样栖息地的新鸟种加入收藏，并解锁专属玩家头像。\n\n以这些横跨美国东西海岸、风格多样的新羽翼，为你的自然保护区注入更加鲜明丰富的色彩吧。"
+                            },
+                            {
+                                "Language": "zh-Hant",
+                                "Text": "通過《展翅翱翔》鳥類牌包：美國鳥類中來自美國各地的鳥兒們，擴展你的鳥類保護區吧！\n\n通過這款由玩家設計的數位版鳥類牌包，為你的自然保護區加入25張擁有獨特能力的美國鳥類卡牌，並聆聽它們動人的歌聲。\n\n將此前從未在《展翅翱翔》數位版中登場、來自美國多樣棲息地的新鳥種加入收藏，並解鎖專屬玩家頭像。\n\n以這些橫跨美國東西海岸、風格多樣的新羽翼，為你的自然保護區注入更加鮮明豐富的色彩吧。"
+                            },
+                            {
+                                "Language": "it",
+                                "Text": "Amplia la tua riserva con il Pacchetto di uccelli di Wingspan: Uccelli degli Stati Uniti, che comprende specie degli Stati Uniti!\n \n Migliora la tua voliera con 25 carte uccello statunitensi con abilità uniche ideate dai fan, e ascolta il loro canto in questo pacchetto di uccelli digitale.\n \n Aggiungi nuovi preferiti alla tua raccolta con specie di uccelli provenienti da un'ampia gamma di habitat degli Stati Uniti, mai viste prima nella versione digitale di Wingspan, e sblocca un ritratto del giocatore esclusivo.\n \n Dai un tocco variegato e sfrontato alla tua raccolta con nuovi piumaggi provenienti da tutto il paese."
+                            },
+                            {
+                                "Language": "ko",
+                                "Text": "'윙스팬 조류 팩: 미국의 새'와 함께 미대륙에 있는 새들로 여러분의 새 안식처를 확장해보세요!\n\n팬들이 디자인한 25종의 미국 새들은 각자 고유한 능력을 가지고 있습니다. 첫 번째 디지털 조류 팩에서 이들의 노랫소리를 들어보세요.\n\n윙스팬 디지털에서 보여준 적 없는 방대한 미국의 서식지에서 여러분의 컬렉션에 새로운 새들을 추가하고, 고유 플레이어 초상화를 획득하세요.\n\n대서양에서 태평양을 아우르는 새로운 새들로 여러분의 보존 지역에 대담하고도 다양한 컬렉션을 추가하세요."
+                            },
+                            {
+                                "Language": "uk",
+                                "Text": "Не проґавте дивовижний набір «Крила: Птахи США», у якому міститься розмаїте птаство прямісінько зі Сполучених Штатів!\n \n Урізноманітніть заповідник створеними шанувальниками 25 картами птахів США з унікальними властивостями та насолоджуйтеся співом пернатих у цьому цифровому наборі птахів.\n \n Доповніть колекцію новими улюбленцями — птахами з різних куточків США, яких раніше не було в цифровій версії «Крил», а також отримайте ексклюзивний портрет гравця.\n \n Запросіть до свого заповідника нових пернатих друзів із різних куточків США."
+                            }
+                        ]
+                    }
+                },
+                {
+                    "PlatformsToShowOn": 2047,
+                    "Text": {
+                        "LocalizedTexts": [
+                            {
+                                "Language": "en",
+                                "Text": "Pick up the Wingspan: Bird Packs Season Pass to instantly secure all upcoming Bird Packs as they release and grow your collection over time. It’s also the most convenient way to expand your sanctuary while getting every pack together at a better price!"
+                            },
+                            {
+                                "Language": "pl",
+                                "Text": "Kup Na Skrzydłach: Ptasie Paczki – Przepustkę Sezonową, aby od razu zapewnić sobie dostęp do wszystkich nadchodzących Ptasich Paczek w dniu ich premiery i stopniowo rozbudowywać swoją kolekcję. To także najwygodniejszy sposób na rozwijanie swojego rezerwatu i zdobycie wszystkich paczek w niższej cenie!"
+                            },
+                            {
+                                "Language": "de",
+                                "Text": "Holt euch den Vogelpaket-Saisonpasses für Wingspan, um euch alle kommenden Vogelpakete direkt zum Veröffentlichungszeitpunkt zu sichern und eure Sammlung nach und nach zu vergrößern. Dies ist auch die einfachste Möglichkeit, eure Sammlung zu erweitern und dabei alle Sets zu einem günstigeren Preis zu erhalten!"
+                            },
+                            {
+                                "Language": "fr",
+                                "Text": "Procurez-vous le Passe de saison « Packs d'oiseaux » de Wingspan pour obtenir instantanément tous les prochains packs d'oiseaux dès leur sortie et enrichir votre collection au fil du temps. C'est le moyen le plus pratique d'agrandir votre sanctuaire tout en profitant d'un prix avantageux sur l'ensemble des packs !"
+                            },
+                            {
+                                "Language": "es",
+                                "Text": "Hazte con el Pase de temporada de paquetes de aves de Wingspan para asegurarte todos los paquetes de aves venideros a medida que se lancen y haz crecer tu colección con el tiempo. También es la forma más cómoda de expandir tu santuario, ¡ya que consigues todos los paquetes a la vez y al mejor precio!"
+                            },
+                            {
+                                "Language": "pt-BR",
+                                "Text": "Adquira o Wingspan: Passe de Temporada de Pacotes de Aves para garantir instantaneamente todos os próximos pacotes conforme forem lançados e expandir sua coleção ao longo do tempo. Além disso, é a forma mais prática de ampliar seu santuário enquanto obtém todos os pacotes por um valor promocional!"
+                            },
+                            {
+                                "Language": "ja",
+                                "Text": "『ウイングスパン』バードパックシーズンパスを入手すれば、今後リリースされる全てのバードパックをリリースと同時に手に入れることができ、時が経つにつれコレクションが拡大します。あなたの鳥たちの楽園を拡張しつつ、お得な価格で全てのパックを手に入れられる、最も便利な方法です！"
+                            },
+                            {
+                                "Language": "ru",
+                                "Text": "Купите сезонный абонемент на наборы птиц для «Крыльев», чтобы получать новинки по мере их выхода и постепенно расширять свою коллекцию. Добавьте новые экземпляры в свой заповедник по выгодной цене!"
+                            },
+                            {
+                                "Language": "zh",
+                                "Text": "购买《展翅翱翔：鸟类牌包季票》，即可在后续牌包发布时自动获得全部内容，逐步壮大你的收藏。这也是扩建自然保护区最方便、最划算的方式，让你以更优惠的价格一次性获得所有牌包吧！"
+                            },
+                            {
+                                "Language": "zh-Hant",
+                                "Text": "購買《展翅翱翔：鳥類牌包季票》，即可在後續牌包發布時自動獲得全部內容，逐步壯大你的收藏。這也是擴建自然保護區最方便、最划算的方式，讓你以更優惠的價格一次性獲得所有牌包吧！"
+                            },
+                            {
+                                "Language": "it",
+                                "Text": "Acquistate il Pass stagionale dei pacchetti di uccelli di Wingspan per assicurarvi subito tutti i prossimi pacchetti di uccelli e aumentare la vostra raccolta. Inoltre, è il modo più economico per ampliare la vostra riserva e ottenere tutti i pacchetti al prezzo migliore!"
+                            },
+                            {
+                                "Language": "ko",
+                                "Text": "윙스팬: 조류 팩 시즌 패스를 구매해 지금 바로 다가올 조류 팩들을 발매와 함께 바로 컬렉션에 추가해보세요. 보다 저렴한 가격으로 모든 팩을 구매해 여러분의 안식처를 확장할 수 있는 가장 간편한 방법입니다!"
+                            },
+                            {
+                                "Language": "uk",
+                                "Text": " Придбайте сезонну перепустку «Крила: Набори птахів», щоб отримати всі майбутні набори птахів одразу після їх виходу та з часом поповнити свою колекцію. Це не тільки найзручніший спосіб отримати більше карт, але й найвигідніший: купувати кожен набір окремо вийде дорожче!"
+                            }
+                        ]
+                    }
+                }
+            ],
+            "Actions": []
         }
     ]
 }
